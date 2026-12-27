@@ -22,5 +22,6 @@ Building reliable APIs, containerized services, and low-level network prototypes
 ## GitHub Activity
 <p align="left">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chand6907&theme=tokyonight" alt="GitHub Profile Summary" height="170em" />
+  
   <img src="https://github-readme-streak-stats.herokuapp.com?user=chand6907&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170em" />
 </p>
