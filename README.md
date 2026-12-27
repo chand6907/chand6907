@@ -5,7 +5,7 @@ Building reliable APIs, containerized services, and low-level network prototypes
 
 - **Portfolio:** https://chand6907.github.io/portfolio/
 - **Featured Live Service:** [`fastapi-crud`](https://fastapi-crud-zjte.onrender.com/docs) (FastAPI · Pydantic · Docker · Render)
-- **Contact:** [spal84453@gmail.com](mailto:spal84453@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chand-%F0%9F%9A%80-4126b52aa/) · [X](https://x.com/pc6907) · [YouTube](https://www.youtube.com/@princechand1612)
+- **Contact:** [spal84453@gmail.com](mailto:spal84453@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chand-%F0%9F%9A%80-4126b52aa/) · [X](https://x.com/pc6907) · [YouTube](https://www.youtube.com/@chand6907)
 
 ## Core Stack
 - **Backend & APIs:** Python, FastAPI, Pydantic, Uvicorn
@@ -13,11 +13,11 @@ Building reliable APIs, containerized services, and low-level network prototypes
 - **Systems & Core CS:** Rust (`tokio` async TCP), Java (DSA), C, C++
 - **Frontend (supporting):** React, TypeScript/JavaScript, Tailwind CSS
 
-## Selected Work
+<!-- ## Selected Work
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | [`fastapi-crud`](https://github.com/chand6907/fastapi-crud) | Containerized CRUD API with `/health` probe, Swagger docs, and live deployment | FastAPI, Docker, Render |
-| **Rust Async TCP POC** | Prototype for concurrent connections and channel-based messaging | Rust, `tokio` |
+| **Rust Async TCP POC** | Prototype for concurrent connections and channel-based messaging | Rust, `tokio` | -->
 
 ## GitHub Activity
 <p align="left">
